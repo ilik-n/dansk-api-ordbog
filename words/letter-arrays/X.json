@@ -1,0 +1,826 @@
+[
+  {
+    "word": "X",
+    "word_upperCase": "X",
+    "word_lowerCase": "x",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=X"
+  },
+  {
+    "word": "XML",
+    "word_upperCase": "XML",
+    "word_lowerCase": "xml",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=XML"
+  },
+  {
+    "word": "Xenia",
+    "word_upperCase": "XENIA",
+    "word_lowerCase": "xenia",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=Xenia"
+  },
+  {
+    "word": "Xenias",
+    "word_upperCase": "XENIAS",
+    "word_lowerCase": "xenias",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=Xenias"
+  },
+  {
+    "word": "Xerxes",
+    "word_upperCase": "XERXES",
+    "word_lowerCase": "xerxes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=Xerxes"
+  },
+  {
+    "word": "x",
+    "word_upperCase": "X",
+    "word_lowerCase": "x",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=x"
+  },
+  {
+    "word": "x'er",
+    "word_upperCase": "X'ER",
+    "word_lowerCase": "x'er",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=x'er"
+  },
+  {
+    "word": "x'erne",
+    "word_upperCase": "X'ERNE",
+    "word_lowerCase": "x'erne",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=x'erne"
+  },
+  {
+    "word": "x'ernes",
+    "word_upperCase": "X'ERNES",
+    "word_lowerCase": "x'ernes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=x'ernes"
+  },
+  {
+    "word": "x'ers",
+    "word_upperCase": "X'ERS",
+    "word_lowerCase": "x'ers",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=x'ers"
+  },
+  {
+    "word": "x'et",
+    "word_upperCase": "X'ET",
+    "word_lowerCase": "x'et",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=x'et"
+  },
+  {
+    "word": "x'ets",
+    "word_upperCase": "X'ETS",
+    "word_lowerCase": "x'ets",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=x'ets"
+  },
+  {
+    "word": "x'te",
+    "word_upperCase": "X'TE",
+    "word_lowerCase": "x'te",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=x'te"
+  },
+  {
+    "word": "xanthippe",
+    "word_upperCase": "XANTHIPPE",
+    "word_lowerCase": "xanthippe",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xanthippe"
+  },
+  {
+    "word": "xanthippen",
+    "word_upperCase": "XANTHIPPEN",
+    "word_lowerCase": "xanthippen",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xanthippen"
+  },
+  {
+    "word": "xanthippens",
+    "word_upperCase": "XANTHIPPENS",
+    "word_lowerCase": "xanthippens",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xanthippens"
+  },
+  {
+    "word": "xanthipper",
+    "word_upperCase": "XANTHIPPER",
+    "word_lowerCase": "xanthipper",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xanthipper"
+  },
+  {
+    "word": "xanthipperne",
+    "word_upperCase": "XANTHIPPERNE",
+    "word_lowerCase": "xanthipperne",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xanthipperne"
+  },
+  {
+    "word": "xanthippernes",
+    "word_upperCase": "XANTHIPPERNES",
+    "word_lowerCase": "xanthippernes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xanthippernes"
+  },
+  {
+    "word": "xanthippers",
+    "word_upperCase": "XANTHIPPERS",
+    "word_lowerCase": "xanthippers",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xanthippers"
+  },
+  {
+    "word": "xanthippes",
+    "word_upperCase": "XANTHIPPES",
+    "word_lowerCase": "xanthippes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xanthippes"
+  },
+  {
+    "word": "xenofobi",
+    "word_upperCase": "XENOFOBI",
+    "word_lowerCase": "xenofobi",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xenofobi"
+  },
+  {
+    "word": "xenofobien",
+    "word_upperCase": "XENOFOBIEN",
+    "word_lowerCase": "xenofobien",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xenofobien"
+  },
+  {
+    "word": "xenofobiens",
+    "word_upperCase": "XENOFOBIENS",
+    "word_lowerCase": "xenofobiens",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xenofobiens"
+  },
+  {
+    "word": "xenofobier",
+    "word_upperCase": "XENOFOBIER",
+    "word_lowerCase": "xenofobier",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xenofobier"
+  },
+  {
+    "word": "xenofobierne",
+    "word_upperCase": "XENOFOBIERNE",
+    "word_lowerCase": "xenofobierne",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xenofobierne"
+  },
+  {
+    "word": "xenofobiernes",
+    "word_upperCase": "XENOFOBIERNES",
+    "word_lowerCase": "xenofobiernes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xenofobiernes"
+  },
+  {
+    "word": "xenofobiers",
+    "word_upperCase": "XENOFOBIERS",
+    "word_lowerCase": "xenofobiers",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xenofobiers"
+  },
+  {
+    "word": "xenofobis",
+    "word_upperCase": "XENOFOBIS",
+    "word_lowerCase": "xenofobis",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xenofobis"
+  },
+  {
+    "word": "xenofobisk",
+    "word_upperCase": "XENOFOBISK",
+    "word_lowerCase": "xenofobisk",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xenofobisk"
+  },
+  {
+    "word": "xenofobiske",
+    "word_upperCase": "XENOFOBISKE",
+    "word_lowerCase": "xenofobiske",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xenofobiske"
+  },
+  {
+    "word": "xenon",
+    "word_upperCase": "XENON",
+    "word_lowerCase": "xenon",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xenon"
+  },
+  {
+    "word": "xenonen",
+    "word_upperCase": "XENONEN",
+    "word_lowerCase": "xenonen",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xenonen"
+  },
+  {
+    "word": "xenonens",
+    "word_upperCase": "XENONENS",
+    "word_lowerCase": "xenonens",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xenonens"
+  },
+  {
+    "word": "xenonet",
+    "word_upperCase": "XENONET",
+    "word_lowerCase": "xenonet",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xenonet"
+  },
+  {
+    "word": "xenonets",
+    "word_upperCase": "XENONETS",
+    "word_lowerCase": "xenonets",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xenonets"
+  },
+  {
+    "word": "xenons",
+    "word_upperCase": "XENONS",
+    "word_lowerCase": "xenons",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xenons"
+  },
+  {
+    "word": "xerografer",
+    "word_upperCase": "XEROGRAFER",
+    "word_lowerCase": "xerografer",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerografer"
+  },
+  {
+    "word": "xerografere",
+    "word_upperCase": "XEROGRAFERE",
+    "word_lowerCase": "xerografere",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerografere"
+  },
+  {
+    "word": "xerograferede",
+    "word_upperCase": "XEROGRAFEREDE",
+    "word_lowerCase": "xerograferede",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerograferede"
+  },
+  {
+    "word": "xerograferedes",
+    "word_upperCase": "XEROGRAFEREDES",
+    "word_lowerCase": "xerograferedes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerograferedes"
+  },
+  {
+    "word": "xerograferende",
+    "word_upperCase": "XEROGRAFERENDE",
+    "word_lowerCase": "xerograferende",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerograferende"
+  },
+  {
+    "word": "xerograferendes",
+    "word_upperCase": "XEROGRAFERENDES",
+    "word_lowerCase": "xerograferendes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerograferendes"
+  },
+  {
+    "word": "xerograferer",
+    "word_upperCase": "XEROGRAFERER",
+    "word_lowerCase": "xerograferer",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerograferer"
+  },
+  {
+    "word": "xerograferes",
+    "word_upperCase": "XEROGRAFERES",
+    "word_lowerCase": "xerograferes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerograferes"
+  },
+  {
+    "word": "xerograferet",
+    "word_upperCase": "XEROGRAFERET",
+    "word_lowerCase": "xerograferet",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerograferet"
+  },
+  {
+    "word": "xerografi",
+    "word_upperCase": "XEROGRAFI",
+    "word_lowerCase": "xerografi",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerografi"
+  },
+  {
+    "word": "xerografien",
+    "word_upperCase": "XEROGRAFIEN",
+    "word_lowerCase": "xerografien",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerografien"
+  },
+  {
+    "word": "xerografiens",
+    "word_upperCase": "XEROGRAFIENS",
+    "word_lowerCase": "xerografiens",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerografiens"
+  },
+  {
+    "word": "xerografier",
+    "word_upperCase": "XEROGRAFIER",
+    "word_lowerCase": "xerografier",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerografier"
+  },
+  {
+    "word": "xerografierne",
+    "word_upperCase": "XEROGRAFIERNE",
+    "word_lowerCase": "xerografierne",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerografierne"
+  },
+  {
+    "word": "xerografiernes",
+    "word_upperCase": "XEROGRAFIERNES",
+    "word_lowerCase": "xerografiernes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerografiernes"
+  },
+  {
+    "word": "xerografiers",
+    "word_upperCase": "XEROGRAFIERS",
+    "word_lowerCase": "xerografiers",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerografiers"
+  },
+  {
+    "word": "xerografis",
+    "word_upperCase": "XEROGRAFIS",
+    "word_lowerCase": "xerografis",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerografis"
+  },
+  {
+    "word": "xerografisk",
+    "word_upperCase": "XEROGRAFISK",
+    "word_lowerCase": "xerografisk",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerografisk"
+  },
+  {
+    "word": "xerografiske",
+    "word_upperCase": "XEROGRAFISKE",
+    "word_lowerCase": "xerografiske",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerografiske"
+  },
+  {
+    "word": "xerografiskes",
+    "word_upperCase": "XEROGRAFISKES",
+    "word_lowerCase": "xerografiskes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerografiskes"
+  },
+  {
+    "word": "xerox",
+    "word_upperCase": "XEROX",
+    "word_lowerCase": "xerox",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xerox"
+  },
+  {
+    "word": "xylofon",
+    "word_upperCase": "XYLOFON",
+    "word_lowerCase": "xylofon",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylofon"
+  },
+  {
+    "word": "xylofonen",
+    "word_upperCase": "XYLOFONEN",
+    "word_lowerCase": "xylofonen",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylofonen"
+  },
+  {
+    "word": "xylofonens",
+    "word_upperCase": "XYLOFONENS",
+    "word_lowerCase": "xylofonens",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylofonens"
+  },
+  {
+    "word": "xylofoner",
+    "word_upperCase": "XYLOFONER",
+    "word_lowerCase": "xylofoner",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylofoner"
+  },
+  {
+    "word": "xylofonerne",
+    "word_upperCase": "XYLOFONERNE",
+    "word_lowerCase": "xylofonerne",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylofonerne"
+  },
+  {
+    "word": "xylofonernes",
+    "word_upperCase": "XYLOFONERNES",
+    "word_lowerCase": "xylofonernes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylofonernes"
+  },
+  {
+    "word": "xylofoners",
+    "word_upperCase": "XYLOFONERS",
+    "word_lowerCase": "xylofoners",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylofoners"
+  },
+  {
+    "word": "xylofonist",
+    "word_upperCase": "XYLOFONIST",
+    "word_lowerCase": "xylofonist",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylofonist"
+  },
+  {
+    "word": "xylofonisten",
+    "word_upperCase": "XYLOFONISTEN",
+    "word_lowerCase": "xylofonisten",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylofonisten"
+  },
+  {
+    "word": "xylofonistens",
+    "word_upperCase": "XYLOFONISTENS",
+    "word_lowerCase": "xylofonistens",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylofonistens"
+  },
+  {
+    "word": "xylofonister",
+    "word_upperCase": "XYLOFONISTER",
+    "word_lowerCase": "xylofonister",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylofonister"
+  },
+  {
+    "word": "xylofonisterne",
+    "word_upperCase": "XYLOFONISTERNE",
+    "word_lowerCase": "xylofonisterne",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylofonisterne"
+  },
+  {
+    "word": "xylofonisternes",
+    "word_upperCase": "XYLOFONISTERNES",
+    "word_lowerCase": "xylofonisternes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylofonisternes"
+  },
+  {
+    "word": "xylofonisters",
+    "word_upperCase": "XYLOFONISTERS",
+    "word_lowerCase": "xylofonisters",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylofonisters"
+  },
+  {
+    "word": "xylofonists",
+    "word_upperCase": "XYLOFONISTS",
+    "word_lowerCase": "xylofonists",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylofonists"
+  },
+  {
+    "word": "xylofons",
+    "word_upperCase": "XYLOFONS",
+    "word_lowerCase": "xylofons",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylofons"
+  },
+  {
+    "word": "xylograf",
+    "word_upperCase": "XYLOGRAF",
+    "word_lowerCase": "xylograf",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylograf"
+  },
+  {
+    "word": "xylografen",
+    "word_upperCase": "XYLOGRAFEN",
+    "word_lowerCase": "xylografen",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografen"
+  },
+  {
+    "word": "xylografens",
+    "word_upperCase": "XYLOGRAFENS",
+    "word_lowerCase": "xylografens",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografens"
+  },
+  {
+    "word": "xylografer",
+    "word_upperCase": "XYLOGRAFER",
+    "word_lowerCase": "xylografer",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografer"
+  },
+  {
+    "word": "xylografere",
+    "word_upperCase": "XYLOGRAFERE",
+    "word_lowerCase": "xylografere",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografere"
+  },
+  {
+    "word": "xylograferede",
+    "word_upperCase": "XYLOGRAFEREDE",
+    "word_lowerCase": "xylograferede",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylograferede"
+  },
+  {
+    "word": "xylograferedes",
+    "word_upperCase": "XYLOGRAFEREDES",
+    "word_lowerCase": "xylograferedes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylograferedes"
+  },
+  {
+    "word": "xylograferende",
+    "word_upperCase": "XYLOGRAFERENDE",
+    "word_lowerCase": "xylograferende",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylograferende"
+  },
+  {
+    "word": "xylograferendes",
+    "word_upperCase": "XYLOGRAFERENDES",
+    "word_lowerCase": "xylograferendes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylograferendes"
+  },
+  {
+    "word": "xylograferer",
+    "word_upperCase": "XYLOGRAFERER",
+    "word_lowerCase": "xylograferer",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylograferer"
+  },
+  {
+    "word": "xylograferes",
+    "word_upperCase": "XYLOGRAFERES",
+    "word_lowerCase": "xylograferes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylograferes"
+  },
+  {
+    "word": "xylograferet",
+    "word_upperCase": "XYLOGRAFERET",
+    "word_lowerCase": "xylograferet",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylograferet"
+  },
+  {
+    "word": "xylograferne",
+    "word_upperCase": "XYLOGRAFERNE",
+    "word_lowerCase": "xylograferne",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylograferne"
+  },
+  {
+    "word": "xylografernes",
+    "word_upperCase": "XYLOGRAFERNES",
+    "word_lowerCase": "xylografernes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografernes"
+  },
+  {
+    "word": "xylografers",
+    "word_upperCase": "XYLOGRAFERS",
+    "word_lowerCase": "xylografers",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografers"
+  },
+  {
+    "word": "xylografi",
+    "word_upperCase": "XYLOGRAFI",
+    "word_lowerCase": "xylografi",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografi"
+  },
+  {
+    "word": "xylografien",
+    "word_upperCase": "XYLOGRAFIEN",
+    "word_lowerCase": "xylografien",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografien"
+  },
+  {
+    "word": "xylografiens",
+    "word_upperCase": "XYLOGRAFIENS",
+    "word_lowerCase": "xylografiens",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografiens"
+  },
+  {
+    "word": "xylografier",
+    "word_upperCase": "XYLOGRAFIER",
+    "word_lowerCase": "xylografier",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografier"
+  },
+  {
+    "word": "xylografierne",
+    "word_upperCase": "XYLOGRAFIERNE",
+    "word_lowerCase": "xylografierne",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografierne"
+  },
+  {
+    "word": "xylografiernes",
+    "word_upperCase": "XYLOGRAFIERNES",
+    "word_lowerCase": "xylografiernes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografiernes"
+  },
+  {
+    "word": "xylografiers",
+    "word_upperCase": "XYLOGRAFIERS",
+    "word_lowerCase": "xylografiers",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografiers"
+  },
+  {
+    "word": "xylografiet",
+    "word_upperCase": "XYLOGRAFIET",
+    "word_lowerCase": "xylografiet",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografiet"
+  },
+  {
+    "word": "xylografiets",
+    "word_upperCase": "XYLOGRAFIETS",
+    "word_lowerCase": "xylografiets",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografiets"
+  },
+  {
+    "word": "xylografis",
+    "word_upperCase": "XYLOGRAFIS",
+    "word_lowerCase": "xylografis",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografis"
+  },
+  {
+    "word": "xylografisk",
+    "word_upperCase": "XYLOGRAFISK",
+    "word_lowerCase": "xylografisk",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografisk"
+  },
+  {
+    "word": "xylografiske",
+    "word_upperCase": "XYLOGRAFISKE",
+    "word_lowerCase": "xylografiske",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografiske"
+  },
+  {
+    "word": "xylografiskes",
+    "word_upperCase": "XYLOGRAFISKES",
+    "word_lowerCase": "xylografiskes",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografiskes"
+  },
+  {
+    "word": "xylografs",
+    "word_upperCase": "XYLOGRAFS",
+    "word_lowerCase": "xylografs",
+    "word_classes": [],
+    "word_inflections": [],
+    "word_meaning_url": "https://ordnet.dk/ddo/ordbog?query=xylografs"
+  }
+]
